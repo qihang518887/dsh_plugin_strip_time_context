@@ -1,0 +1,6 @@
+# Host-level row: applies to every Agent regardless of the selected preset.
+# No preset's plugin list is edited, so official updates cannot undo this.
+- insert:
+    - id: strip-time-context
+      name: '@local/strip-time-context'
+      config: {}

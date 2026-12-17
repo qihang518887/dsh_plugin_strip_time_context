@@ -1,0 +1,28 @@
+{
+  "name": "@local/strip-time-context",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "type": "module",
+  "description": "Strip DSH's injected time-context reminders from every agent in every mode.",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ]
+}

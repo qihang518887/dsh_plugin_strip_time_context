@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Strip time reminders",
+    "description": "Remove DSH's automatic time-context reminders from all agents and all modes. Runs at request preparation and filters only injected time readings, leaving user messages, tool output and other context untouched. Update-safe because it does not modify any preset's plugin list."
+  }
+}
