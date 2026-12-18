@@ -1,14 +1,15 @@
 {
   "name": "@local/strip-time-context",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "engines": {
     "dsh": "^0.3.0-rc.3"
   },
   "type": "module",
-  "description": "Strip DSH's injected time-context reminders from every agent in every mode.",
+  "description": "Filter DSH's injected time-context reminders and optionally follow the Windows system proxy.",
   "exports": {
     ".": "./index.js",
+    "./client": "./client.js",
     "./package.json": "./package.json",
     "./locale/*.json": "./locale/*.json",
     "./icon": "./icon.svg"
@@ -16,10 +17,20 @@
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-settings-general",
+        "@deepseek-ai/dsh-client-locale"
+      ]
     }
   },
   "files": [
     "index.js",
+    "client.js",
     "cordis.patch.yml",
     "locale/*.json",
     "icon.svg",

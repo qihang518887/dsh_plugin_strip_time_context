@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Strip time reminders",
-    "description": "Remove DSH's automatic time-context reminders from all agents and all modes. Runs at request preparation and filters only injected time readings, leaving user messages, tool output and other context untouched. Update-safe because it does not modify any preset's plugin list."
+    "title": "Time reminders & proxy",
+    "description": "Adds a Settings page with two controls: filter DSH's automatic time-context reminders for all agents, and make DSH follow the Windows system proxy. It reads the system manual proxy switch: requests use the proxy while the system proxy is on, connect directly while it is off, and switch back automatically when it is turned on again, with no DSH restart. Filtering removes only injected time readings and leaves user messages, tool output and other context untouched; no preset plugin list is modified, so official updates cannot undo it."
   }
 }
