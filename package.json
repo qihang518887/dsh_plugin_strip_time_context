@@ -7,6 +7,14 @@
   },
   "type": "module",
   "description": "Filter DSH's injected time-context reminders and optionally follow the Windows system proxy.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qihang518887/dsh_plugin_strip_time_context.git"
+  },
+  "homepage": "https://github.com/qihang518887/dsh_plugin_strip_time_context#readme",
+  "bugs": {
+    "url": "https://github.com/qihang518887/dsh_plugin_strip_time_context/issues"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
